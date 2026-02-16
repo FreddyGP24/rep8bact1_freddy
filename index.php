@@ -9,5 +9,8 @@
     <h1>
         Bienvenido a la página de Freddy
     </h1>
+    <br>
+    <br>
+    <a href="./acercade.php">Acerca de</a>
 </body>
 </html>
